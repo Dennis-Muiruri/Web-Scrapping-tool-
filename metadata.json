@@ -1,0 +1,5 @@
+{
+  "name": "Kenya AML Monitor",
+  "description": "Adverse media scanner for AML, TF, and PF risks in Kenya using Google News RSS.",
+  "requestFramePermissions": []
+}
